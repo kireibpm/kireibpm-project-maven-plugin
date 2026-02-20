@@ -82,7 +82,7 @@
     <mockito-junit-jupiter.version>5.21.0</mockito-junit-jupiter.version>
     <mockito-core.version>5.21.0</mockito-core.version>
     <assertj-core.version>3.27.7</assertj-core.version>
-    <logback-classic.version>1.2.13</logback-classic.version>
+    <logback-classic.version>1.5.32</logback-classic.version>
     <!-- Sonar -->
     <sonar.projectKey>${sonar.organization}_bonita-project-maven-plugin</sonar.projectKey>
     <sonar.moduleKey>${project.groupId}:${project.artifactId}</sonar.moduleKey>

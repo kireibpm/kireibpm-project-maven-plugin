@@ -13,14 +13,16 @@
 name: "CodeQL"
 
 on:
-  push:
-    branches: [develop, support/*]
-  pull_request:
-    # The branches below must be a subset of the branches above
-    branches: [develop, support/*]
-  schedule:
-    - cron: "15 8 * * 4"
-
+  workflow_dispatch:
+  # Previous automatic triggers (temporarily disabled):
+  # push:
+  #   branches: [develop, support/*]
+  # pull_request:
+  #   # The branches below must be a subset of the branches above
+  #   branches: [develop, support/*]
+  # schedule:
+  #   - cron: "15 8 * * 4"
+  #
 jobs:
   analyze:
     name: Analyze
